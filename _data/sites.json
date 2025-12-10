@@ -8660,6 +8660,14 @@
         "domains": ["grubhub.com"]
     },
     {
+        "name": "Grundstoff",
+        "difficulty": "hard",
+        "url": "https://www.grundstoff.net/",
+        "notes": "You have to contact the support team by email to request account deletion. There is no help page with information about account deletion.",
+        "notes_de": "Account-Löschung erfordert es, den Kundensupport über E-Mail zu kontaktieren. Es gibt keine Support-Seite, die Informationen zur Account-Löschung enthält.",
+        "domains": ["grundstoff.net"]
+    },
+    {
         "name": "Gryphline",
         "url": "https://user.gryphline.com/cancellation",
         "difficulty": "medium",
